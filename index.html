@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+  <script>
+    window.addEventListener('error', function (e) {
+      document.documentElement.innerHTML += '<div style="background:red;color:white;position:fixed;top:0;left:0;z-index:99999;padding:20px;width:100vw;height:100vh;font-size:20px;"><h2>Erro na página:</h2><pre>' + (e.error ? e.error.stack : e.message) + '</pre></div>';
+    });
+  </script>
+  <!-- ... existing scripts ... -->
+  <title>E-book Amigurumi Fate Incantate - +100 Modelli Esclusivi</title>
+
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
